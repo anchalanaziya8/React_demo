@@ -1,6 +1,7 @@
 import Header from "./Header.jsx";
 import Footer from "./Footer.jsx";
 import Food from "./Food.jsx";
+import State from "./State.jsx";
 function App(){
   return(
     <>
@@ -11,6 +12,8 @@ function App(){
       <Footer />
       <hr />
       <Food  />
+      <hr />
+      <State />
     </>
   );
 }
